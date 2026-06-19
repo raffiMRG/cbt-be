@@ -1,0 +1,13 @@
+.env
+
+/server
+/cbt-be
+*.exe
+*.test
+*.out
+*.prof
+*.orig
+
+storage/snapshots/
+
+.DS_Store
